@@ -1,0 +1,25 @@
+role,skills,tech_stack,demand_score
+Data Scientist,Python;SQL;Machine Learning;Statistics;Data Analysis;Pandas;Data Visualization,Python + Jupyter + Pandas + scikit-learn + Tableau,92
+Machine Learning Engineer,Python;Machine Learning;Deep Learning;TensorFlow;PyTorch;Docker;MLOps,Python + PyTorch + TensorFlow + MLflow + Docker,95
+AI Research Scientist,Python;Deep Learning;PyTorch;Mathematics;Statistics;NLP;Computer Vision,Python + PyTorch + Hugging Face + CUDA,70
+Data Analyst,SQL;Excel;Data Analysis;Data Visualization;Statistics;Tableau;Power BI,SQL + Excel + Tableau + Power BI,88
+Data Engineer,Python;SQL;Spark;ETL;Cloud Computing;Airflow;Data Warehousing,Python + Apache Spark + Airflow + Snowflake + AWS,90
+DevOps Engineer,Linux;Docker;Kubernetes;CI/CD;Automation;Cloud Computing;Python;Git,Docker + Kubernetes + Jenkins + Terraform + AWS,93
+Cloud Engineer,Cloud Computing;AWS;Azure;Networking;Linux;Terraform;Automation,AWS + Azure + Terraform + CloudFormation,91
+Cloud Architect,Cloud Computing;AWS;Azure;System Design;Security;Networking;Kubernetes,AWS + Azure + Kubernetes + Terraform,85
+Site Reliability Engineer,Linux;Kubernetes;Monitoring;Automation;Python;Cloud Computing;Incident Response,Kubernetes + Prometheus + Grafana + Python + GCP,84
+System Administrator,Linux;Windows Server;Networking;Bash;Automation;Security;Troubleshooting,Linux + Windows Server + Bash + PowerShell + Ansible,72
+Backend Developer,Java;Python;SQL;APIs;Git;Data Structures;System Design,Java + Spring Boot + Python + PostgreSQL + REST APIs,94
+Frontend Developer,JavaScript;HTML;CSS;React;TypeScript;UI Design;Git,JavaScript + TypeScript + React + Tailwind CSS,89
+Full Stack Developer,JavaScript;React;Node.js;SQL;APIs;Git;HTML;CSS,React + Node.js + Express + PostgreSQL + Docker,93
+Mobile App Developer,Kotlin;Swift;Flutter;APIs;UI Design;Git;Firebase,Kotlin + Swift + Flutter + Firebase,82
+Cybersecurity Analyst,Security;Networking;Linux;Incident Response;SIEM;Python;Threat Analysis,Splunk + Wireshark + Kali Linux + Python,90
+Penetration Tester,Security;Networking;Linux;Python;Bash;Ethical Hacking;Threat Analysis,Kali Linux + Burp Suite + Metasploit + Nmap,78
+Database Administrator,SQL;Database Management;PostgreSQL;Backup and Recovery;Performance Tuning;Security;Linux,PostgreSQL + MySQL + Oracle + SQL Server,74
+Game Developer,C++;C#;Unity;Unreal Engine;Mathematics;3D Graphics;Git,Unity + C# + Unreal Engine + C++,68
+Embedded Systems Engineer,C;C++;Electronics;Microcontrollers;RTOS;Linux;IoT,C + C++ + ARM Cortex + FreeRTOS + Arduino,71
+Business Intelligence Developer,SQL;Data Warehousing;Power BI;Tableau;ETL;Data Analysis;Excel,SQL Server + SSIS + Power BI + Tableau,80
+NLP Engineer,Python;NLP;Machine Learning;Deep Learning;PyTorch;Hugging Face;APIs,Python + Hugging Face Transformers + spaCy + FastAPI,83
+Computer Vision Engineer,Python;Computer Vision;Deep Learning;OpenCV;PyTorch;Mathematics;C++,Python + OpenCV + PyTorch + YOLO,79
+QA Automation Engineer,Automation;Python;Java;Selenium;Testing;CI/CD;Git,Selenium + PyTest + JUnit + Jenkins,76
+Blockchain Developer,Solidity;JavaScript;Cryptography;Smart Contracts;APIs;Git;Security,Solidity + Ethereum + Hardhat + Web3.js,65
